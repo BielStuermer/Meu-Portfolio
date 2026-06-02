@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Luis Gabriel Stuermer" />
+  <meta name="description"
+    content="Portfólio profissional de Luis Gabriel Stuermer — Estudante de Engenharia de Software e desenvolvedor Full Stack em formação." />
+  <meta name="theme-color" content="#0a0a0f" />
+
+  <title>Luis Gabriel Stuermer | Desenvolvedor Full Stack</title>
+
+  <!-- Preconnect to Google Fonts for faster loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Decorative animated background blobs -->
+  <div class="background-effects" aria-hidden="true">
+    <span class="blob blob--one"></span>
+    <span class="blob blob--two"></span>
+    <span class="blob blob--three"></span>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a href="#hero" class="nav__logo" aria-label="Voltar ao início">
+        <span class="nav__logo-mark">&lt;/&gt;</span>
+        <span class="nav__logo-text">Luis Stuermer</span>
+      </a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" class="nav__link">Sobre</a></li>
+        <li><a href="#skills" class="nav__link">Habilidades</a></li>
+        <li><a href="#experience" class="nav__link">Experiência</a></li>
+        <li><a href="#projects" class="nav__link">Projetos</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contato</a></li>
+      </ul>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menu de navegação"
+        aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="container hero__content">
+        <p class="hero__greeting reveal" data-reveal>
+          <span class="hero__wave">👋</span> Olá, eu sou
+        </p>
+
+        <h1 class="hero__name reveal" data-reveal data-reveal-delay="1">
+          Luis Gabriel Stuermer
+        </h1>
+
+        <h2 class="hero__title reveal" data-reveal data-reveal-delay="2">
+          <span class="gradient-text">Estudante de Engenharia de Software</span>
+          <span class="hero__title-sep">|</span>
+          <span class="gradient-text">Desenvolvedor Full Stack em Formação</span>
+        </h2>
+
+        <div class="hero__actions reveal" data-reveal data-reveal-delay="3">
+          <a href="#contact" class="btn btn--primary">
+            Entrar em Contato
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z" />
+            </svg>
+          </a>
+          <a href="#projects" class="btn btn--ghost">
+            Ver Projetos
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Rolar para a próxima seção">
+        <span class="hero__scroll-text">Role para baixo</span>
+        <span class="hero__scroll-mouse">
+          <span class="hero__scroll-wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <span class="section__eyebrow">01 — Quem sou eu</span>
+          <h2 class="section__title">Sobre Mim</h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text reveal" data-reveal>
+            <p>
+              Sou estudante de <strong>Engenharia de Software na FIAP</strong>,
+              construindo uma carreira sólida no desenvolvimento de software com
+              foco em criar soluções que realmente fazem diferença.
+            </p>
+            <p>
+              Tenho conhecimento em <strong>HTML, CSS, JavaScript, Python, Java
+              e SQL</strong>, e meu objetivo é me especializar como desenvolvedor
+              <strong>Full Stack</strong>. Trabalho com <strong>Git e GitHub</strong>
+              no controle de versão e estou sempre estudando novas tecnologias e
+              boas práticas de desenvolvimento.
+            </p>
+            <p>
+              Acredito que a tecnologia tem o poder de transformar realidades.
+              Por isso, dedico-me a desenvolver soluções que resolvem problemas
+              do mundo real, aprimorando minhas habilidades profissionais por
+              meio de projetos acadêmicos e aprendizado contínuo.
+            </p>
+          </div>
+
+          <aside class="about__highlights reveal" data-reveal data-reveal-delay="2">
+            <article class="glass-card about__card">
+              <span class="about__card-icon" aria-hidden="true">🎓</span>
+              <h3 class="about__card-title">Formação</h3>
+              <p class="about__card-text">Engenharia de Software — FIAP</p>
+            </article>
+            <article class="glass-card about__card">
+              <span class="about__card-icon" aria-hidden="true">🚀</span>
+              <h3 class="about__card-title">Foco</h3>
+              <p class="about__card-text">Desenvolvimento Full Stack</p>
+            </article>
+            <article class="glass-card about__card">
+              <span class="about__card-icon" aria-hidden="true">📚</span>
+              <h3 class="about__card-title">Mentalidade</h3>
+              <p class="about__card-text">Aprendizado contínuo</p>
+            </article>
+            <article class="glass-card about__card">
+              <span class="about__card-icon" aria-hidden="true">💡</span>
+              <h3 class="about__card-title">Propósito</h3>
+              <p class="about__card-text">Resolver problemas reais</p>
+            </article>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <span class="section__eyebrow">02 — O que eu uso</span>
+          <h2 class="section__title">Habilidades</h2>
+          <p class="section__subtitle">
+            Tecnologias e ferramentas que utilizo para construir soluções.
+          </p>
+        </header>
+
+        <div class="skills">
+          <!-- Front-End -->
+          <article class="glass-card skill-group reveal" data-reveal>
+            <h3 class="skill-group__title">
+              <span class="skill-group__dot" style="--dot: var(--accent)"></span>
+              Front-End
+            </h3>
+            <ul class="skill-group__list">
+              <li class="skill-chip">HTML</li>
+              <li class="skill-chip">CSS</li>
+              <li class="skill-chip">JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Back-End -->
+          <article class="glass-card skill-group reveal" data-reveal data-reveal-delay="1">
+            <h3 class="skill-group__title">
+              <span class="skill-group__dot" style="--dot: var(--accent-2)"></span>
+              Back-End
+            </h3>
+            <ul class="skill-group__list">
+              <li class="skill-chip">Python</li>
+              <li class="skill-chip">Java</li>
+            </ul>
+          </article>
+
+          <!-- Database -->
+          <article class="glass-card skill-group reveal" data-reveal data-reveal-delay="2">
+            <h3 class="skill-group__title">
+              <span class="skill-group__dot" style="--dot: var(--accent-3)"></span>
+              Banco de Dados
+            </h3>
+            <ul class="skill-group__list">
+              <li class="skill-chip">SQL</li>
+            </ul>
+          </article>
+
+          <!-- Tools -->
+          <article class="glass-card skill-group reveal" data-reveal data-reveal-delay="3">
+            <h3 class="skill-group__title">
+              <span class="skill-group__dot" style="--dot: #f5a623"></span>
+              Ferramentas
+            </h3>
+            <ul class="skill-group__list">
+              <li class="skill-chip">Git</li>
+              <li class="skill-chip">GitHub</li>
+              <li class="skill-chip">VS Code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <span class="section__eyebrow">03 — Trajetória</span>
+          <h2 class="section__title">Experiência Profissional</h2>
+          <p class="section__subtitle">
+            Vivências que desenvolveram minha responsabilidade, organização e
+            relacionamento interpessoal.
+          </p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal" data-reveal>
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <div class="glass-card timeline__card">
+              <h3 class="timeline__role">Assistente Financeiro</h3>
+              <p class="timeline__summary">
+                Atuação em rotinas financeiras e administrativas com foco em
+                organização e precisão.
+              </p>
+              <ul class="timeline__tasks">
+                <li>Controle financeiro</li>
+                <li>Rotinas administrativas</li>
+                <li>Suporte interno</li>
+                <li>Organização de documentos</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal" data-reveal data-reveal-delay="2">
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <div class="glass-card timeline__card">
+              <h3 class="timeline__role">Representante de Vendas</h3>
+              <p class="timeline__summary">
+                Experiência em atendimento e relacionamento com clientes,
+                desenvolvendo habilidades de comunicação e negociação.
+              </p>
+              <ul class="timeline__tasks">
+                <li>Atendimento ao cliente</li>
+                <li>Vendas</li>
+                <li>Negociação</li>
+                <li>Gestão do relacionamento com o cliente</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <span class="section__eyebrow">04 — Em destaque</span>
+          <h2 class="section__title">Projetos</h2>
+          <p class="section__subtitle">
+            Soluções que desenvolvi aplicando conceitos de tecnologia a
+            problemas reais.
+          </p>
+        </header>
+
+        <div class="projects">
+          <!-- Project 1 -->
+          <article class="glass-card project-card reveal" data-reveal>
+            <div class="project-card__top">
+              <span class="project-card__icon" aria-hidden="true">🛰️</span>
+              <span class="project-card__tag">Monitoramento Ambiental</span>
+            </div>
+            <h3 class="project-card__name">OrbitGuard</h3>
+            <p class="project-card__description">
+              Sistema de monitoramento ambiental inspirado em tecnologias de
+              observação da Terra utilizadas na indústria espacial. O projeto
+              monitora dados de temperatura e umidade para identificar riscos de
+              incêndios florestais por meio de sensores simulados e análise
+              ambiental.
+            </p>
+            <a href="https://github.com/BielStuermer/orbitguard" class="btn btn--card"
+              target="_blank" rel="noopener noreferrer">
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"
+                stroke="none">
+                <path
+                  d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.21 3.44 9.63 8.21 11.19.6.11.82-.25.82-.56v-2c-3.34.71-4.04-1.58-4.04-1.58-.55-1.36-1.34-1.72-1.34-1.72-1.09-.73.08-.72.08-.72 1.2.08 1.84 1.21 1.84 1.21 1.07 1.8 2.81 1.28 3.49.98.11-.76.42-1.28.76-1.57-2.67-.3-5.47-1.3-5.47-5.79 0-1.28.47-2.33 1.23-3.15-.12-.3-.53-1.5.12-3.12 0 0 1.01-.32 3.3 1.2a11.6 11.6 0 0 1 6 0c2.29-1.52 3.3-1.2 3.3-1.2.65 1.62.24 2.82.12 3.12.77.82 1.23 1.87 1.23 3.15 0 4.5-2.81 5.48-5.49 5.77.43.36.81 1.08.81 2.18v3.23c0 .31.22.68.83.56C20.56 21.91 24 17.5 24 12.29 24 5.78 18.63.5 12 .5z" />
+              </svg>
+              Ver Repositório
+            </a>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card reveal" data-reveal data-reveal-delay="2">
+            <div class="project-card__top">
+              <span class="project-card__icon" aria-hidden="true">🚦</span>
+              <span class="project-card__tag">Mobilidade Urbana</span>
+            </div>
+            <h3 class="project-card__name">UrbanFlow</h3>
+            <p class="project-card__description">
+              Sistema inteligente de roteamento de transporte público projetado
+              para otimizar a mobilidade urbana através da análise de rotas e de
+              dados de transporte, contribuindo para deslocamentos mais
+              eficientes nas cidades.
+            </p>
+            <a href="https://github.com/BielStuermer/UrbanFlow" class="btn btn--card"
+              target="_blank" rel="noopener noreferrer">
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"
+                stroke="none">
+                <path
+                  d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.21 3.44 9.63 8.21 11.19.6.11.82-.25.82-.56v-2c-3.34.71-4.04-1.58-4.04-1.58-.55-1.36-1.34-1.72-1.34-1.72-1.09-.73.08-.72.08-.72 1.2.08 1.84 1.21 1.84 1.21 1.07 1.8 2.81 1.28 3.49.98.11-.76.42-1.28.76-1.57-2.67-.3-5.47-1.3-5.47-5.79 0-1.28.47-2.33 1.23-3.15-.12-.3-.53-1.5.12-3.12 0 0 1.01-.32 3.3 1.2a11.6 11.6 0 0 1 6 0c2.29-1.52 3.3-1.2 3.3-1.2.65 1.62.24 2.82.12 3.12.77.82 1.23 1.87 1.23 3.15 0 4.5-2.81 5.48-5.49 5.77.43.36.81 1.08.81 2.18v3.23c0 .31.22.68.83.56C20.56 21.91 24 17.5 24 12.29 24 5.78 18.63.5 12 .5z" />
+              </svg>
+              Ver Repositório
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section__header reveal" data-reveal>
+          <span class="section__eyebrow">05 — Vamos conversar</span>
+          <h2 class="section__title">Entre em Contato</h2>
+          <p class="section__subtitle">
+            Aberto a oportunidades, projetos e novas conexões. Sinta-se à
+            vontade para me chamar.
+          </p>
+        </header>
+
+        <div class="contact reveal" data-reveal>
+          <a href="mailto:luispstuermer2004@outlook.com"
+            class="glass-card contact-card contact-card--email">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <rect x="2" y="4" width="20" height="16" rx="2.5" />
+                <path d="m3 7 9 6 9-6" />
+              </svg>
+            </span>
+            <span class="contact-card__label">Email</span>
+            <span class="contact-card__value">luispstuermer2004@outlook.com</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/luis-gabriel-pinheiro-stuermer-796804226/"
+            class="glass-card contact-card contact-card--linkedin"
+            target="_blank" rel="noopener noreferrer">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                <path
+                  d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.8 0 0 .78 0 1.74v20.52C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.74V1.74C24 .78 23.2 0 22.22 0z" />
+              </svg>
+            </span>
+            <span class="contact-card__label">LinkedIn</span>
+            <span class="contact-card__value">Luis Gabriel Stuermer</span>
+          </a>
+
+          <a href="https://www.instagram.com/bielstuermer/"
+            class="glass-card contact-card contact-card--instagram"
+            target="_blank" rel="noopener noreferrer">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5.5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <span class="contact-card__label">Instagram</span>
+            <span class="contact-card__value">@bielstuermer</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#hero" class="footer__logo">
+        <span class="nav__logo-mark">&lt;/&gt;</span>
+        Luis Stuermer
+      </a>
+      <p class="footer__text">
+        Desenvolvido com dedicação por Luis Gabriel Stuermer
+        · <span id="footer-year"></span>
+      </p>
+      <ul class="footer__socials">
+        <li>
+          <a href="https://www.linkedin.com/in/luis-gabriel-pinheiro-stuermer-796804226/"
+            target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path
+                d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.8 0 0 .78 0 1.74v20.52C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.74V1.74C24 .78 23.2 0 22.22 0z" />
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/bielstuermer/" target="_blank"
+            rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5.5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none" />
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/BielStuermer" target="_blank"
+            rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path
+                d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.21 3.44 9.63 8.21 11.19.6.11.82-.25.82-.56v-2c-3.34.71-4.04-1.58-4.04-1.58-.55-1.36-1.34-1.72-1.34-1.72-1.09-.73.08-.72.08-.72 1.2.08 1.84 1.21 1.84 1.21 1.07 1.8 2.81 1.28 3.49.98.11-.76.42-1.28.76-1.57-2.67-.3-5.47-1.3-5.47-5.79 0-1.28.47-2.33 1.23-3.15-.12-.3-.53-1.5.12-3.12 0 0 1.01-.32 3.3 1.2a11.6 11.6 0 0 1 6 0c2.29-1.52 3.3-1.2 3.3-1.2.65 1.62.24 2.82.12 3.12.77.82 1.23 1.87 1.23 3.15 0 4.5-2.81 5.48-5.49 5.77.43.36.81 1.08.81 2.18v3.23c0 .31.22.68.83.56C20.56 21.91 24 17.5 24 12.29 24 5.78 18.63.5 12 .5z" />
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP ============ -->
+  <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
